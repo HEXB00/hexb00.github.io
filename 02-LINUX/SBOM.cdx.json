@@ -1,0 +1,110 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "hexboo-linux-server",
+      "version": "5.0.0-beta8"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "python3",
+      "purl": "pkg:deb/debian/python3?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-fastapi",
+      "purl": "pkg:deb/debian/python3-fastapi?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-uvicorn",
+      "purl": "pkg:deb/debian/python3-uvicorn?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-uvloop",
+      "purl": "pkg:deb/debian/python3-uvloop?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-httptools",
+      "purl": "pkg:deb/debian/python3-httptools?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-sqlalchemy",
+      "purl": "pkg:deb/debian/python3-sqlalchemy?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-pydantic",
+      "purl": "pkg:deb/debian/python3-pydantic?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-python-multipart",
+      "purl": "pkg:deb/debian/python3-python-multipart?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-bcrypt",
+      "purl": "pkg:deb/debian/python3-bcrypt?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-cryptography",
+      "purl": "pkg:deb/debian/python3-cryptography?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-httpx",
+      "purl": "pkg:deb/debian/python3-httpx?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "python3-psutil",
+      "purl": "pkg:deb/debian/python3-psutil?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "ffmpeg",
+      "purl": "pkg:deb/debian/ffmpeg?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "ca-certificates",
+      "purl": "pkg:deb/debian/ca-certificates?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "iproute2",
+      "purl": "pkg:deb/debian/iproute2?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    },
+    {
+      "type": "library",
+      "name": "tzdata",
+      "purl": "pkg:deb/debian/tzdata?distro=debian-13",
+      "description": "Wird bei der Installation aus den Debian-Paketquellen installiert; die Version bestimmt das Zielsystem."
+    }
+  ]
+}

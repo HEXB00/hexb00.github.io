@@ -1,0 +1,87 @@
+{
+  "product": "HEXBOO Linux Server Edition",
+  "version": "5.0.0-beta8",
+  "channel": "beta",
+  "api_version": "3.1.0",
+  "min_client_api": "3.0.0",
+  "created_at_utc": "2026-12-17T07:35:59Z",
+  "signing_key_sha256": "61:42:65:CD:45:03:81:C2:BF:D3:19:09:A6:DA:C4:F8:D2:C2:05:50:EE:13:92:3C:E2:12:4C:09:80:A2:4A:48",
+  "files": {
+    "API-CONTRACT.md": {
+      "sha256": "91b849d9f38c378db76b0a87c9707a065eb2567f583434ef9c450af82f1d980e",
+      "bytes": 40136
+    },
+    "API-ENDPOINTS.md": {
+      "sha256": "4623ca6ce8df8c07c30d9905a442cdbc1a6ce694156dd1f29852dede84f7ea4f",
+      "bytes": 6159
+    },
+    "BACKUP-RESTORE.md": {
+      "sha256": "738a7cea42fec459e5cfff8e147a7d8a67ce833575d72d16e1adfb430bbd4ac5",
+      "bytes": 5576
+    },
+    "CHANGELOG.md": {
+      "sha256": "05fb0746797162836986b5a6b6915895d75bfbe77d56c1636275b9bbf377abb9",
+      "bytes": 21822
+    },
+    "COMPATIBILITY.md": {
+      "sha256": "551f97c1f61f4b965a3d3bdd7b4fdef7fdfdd42a9041dc738fac0f2480dc8a49",
+      "bytes": 9870
+    },
+    "DATABASE-ARCHITECTURE.md": {
+      "sha256": "9d65e0dc1d4182c211d5934bd2d3c8f135902504b5f8d7e8cfe7c933a7b0c916",
+      "bytes": 8900
+    },
+    "HEXBOO-Linux-Installer-5.0.0-beta8.tar.gz": {
+      "sha256": "92294a0a6edace9ff6dd359a50e6e62da35c4f9128fa787e8be91cd4e78f9903",
+      "bytes": 998798
+    },
+    "HEXBOO-Linux-Update-5.0.0-beta8.tar.gz": {
+      "sha256": "41e3e25524fedb75e2e4f4fd7d3783eb08cd71702ac3ccc68c2721578b2a63a8",
+      "bytes": 998077
+    },
+    "INSTALLATION-DE.md": {
+      "sha256": "f14bfd25eccf8fc0d0fbba869623d80baf321fea2b65e447c3b02e268c1daebc",
+      "bytes": 5545
+    },
+    "INSTALLATION-EN.md": {
+      "sha256": "0193246a05a1759653fae3e04db62b6e7950b02b085fc6d2c7b8a9ebc776a653",
+      "bytes": 4945
+    },
+    "LICENSES/hls.js-1.7.5-LICENSE.txt": {
+      "sha256": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db",
+      "bytes": 1338
+    },
+    "LICENSES/mpegts.js-1.8.2-bundled-notices.txt": {
+      "sha256": "dc4d5273f129801a2575dcb2649d5ad2ca06be1334c9be2a8f7929118e0e8668",
+      "bytes": 365
+    },
+    "LICENSES/mpegts.js-1.8.2-LICENSE.txt": {
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "bytes": 11357
+    },
+    "LICENSES/README.txt": {
+      "sha256": "1861c5383285b7fc7b4261a92c2e42e26cc690ef95a355c758862ee0a404d653",
+      "bytes": 226
+    },
+    "SBOM.cdx.json": {
+      "sha256": "19956a052b865af07348db6043bd22348dbea7091805d72c95b86ce3e8fc2121",
+      "bytes": 4408
+    },
+    "SECURITY.md": {
+      "sha256": "ddea41958b42093c12a49792695f763f467a8827fd89a8979462a0a5b68c5b15",
+      "bytes": 7743
+    },
+    "THIRD-PARTY-LICENSES.md": {
+      "sha256": "9fe6b8c669a057bf23b137ed6980e80745591af18b1a254bea45c6493ee44c8b",
+      "bytes": 3063
+    },
+    "UPDATE-DE.md": {
+      "sha256": "ca2427aba423dac136826ed0ae937518e0783e6e038d68375efa4aa4a3f78924",
+      "bytes": 2833
+    },
+    "UPDATE-EN.md": {
+      "sha256": "0c5346fd10dd7fd76c7fc312b70f0b93329cf54f59f9aa2f679bdf5f0778bc1f",
+      "bytes": 2551
+    }
+  }
+}

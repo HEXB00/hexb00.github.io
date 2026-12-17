@@ -1,0 +1,32 @@
+HEXBOO TV Next 5.0.0-alpha10 – Installation
+===========================================
+
+Voraussetzung: Fire TV / Android TV mit Android 7.0 oder neuer, ein laufender HEXBOO-Server (Windows-Version oder Linux-Edition).
+
+1. APK auf das Gerät bringen (z. B. "Downloader" auf Fire TV, oder ADB im eigenen Heimnetz).
+   Prüfsumme der Datei mit SHA256SUMS.txt vergleichen.
+2. "Apps aus unbekannten Quellen" für die installierende App erlauben.
+3. Installieren. Paketname: com.hexboo.tv.next (getrennt von älteren HEXBOO-Apps, diese bleiben unberührt).
+4. Start: Serveradresse eintragen (IP, Name oder Domain, optional mit Port, z. B. mein-server:8443).
+   Die App prueft den Server und zeigt den CA-Fingerabdruck (SHA-256). Vergleiche ihn mit dem Fingerabdruck im
+   Admin Center des Servers (Zertifikat). Erst nach deiner Bestaetigung wird die CA dieses Servers dauerhaft nur fuer ihn vertraut.
+   Server mit oeffentlich vertrautem Zertifikat (z. B. Let's Encrypt) brauchen keine Bestaetigung.
+5. Anmelden: entweder "Mit Kopplungscode koppeln" (Code im Admin Center unter Geraete koppeln freigeben, 10 Minuten gueltig,
+   einmalig) oder mit Benutzername und Passwort. Zugangsdaten werden erst gesendet, wenn der Server verifiziert ist.
+   Die Zertifikatspruefung laesst sich nicht abschalten. Mehrere Server koennen gemerkt werden; jeder behaelt seine eigene Anmeldung (Einstellungen > Server und Verbindung > Server wechseln).
+   Aendert sich die CA eines bekannten Servers (z. B. nach einer Neuinstallation), warnt die App und verlangt eine neue Bestaetigung des Fingerabdrucks.
+Update einer vorhandenen Version
+--------------------------------
+- Einfach über die alte Version installieren (nicht deinstallieren!). Das funktioniert nur, wenn beide APKs mit demselben
+  Schlüssel signiert sind. Einstellungen, Profile, Layouts, Fernbedienungsbelegung und lokale Daten bleiben erhalten.
+- Vor dem ersten Start der neuen Version legt die App automatisch eine Sicherung an
+  (Android/data/com.hexboo.tv.next/files/Sicherungen).
+- Wechsel von einer Test-Version (anderer Signaturschlüssel) auf die öffentliche Version: Android verweigert das Überinstallieren.
+  Vorher unter Einstellungen > Backup eine Vollsicherung erstellen und die Datei aus dem Sicherungsordner kopieren,
+  dann deinstallieren, neue APK installieren und die Sicherung zurückspielen.
+
+Backup auf ein anderes Gerät
+----------------------------
+Sicherungsdatei (.hxbackup) aus dem Ordner Sicherungen kopieren und in denselben Ordner auf dem anderen Gerät legen,
+dann Einstellungen > Backup und Wiederherstellung > Vorschau > Jetzt wiederherstellen.
+Die Sicherung enthält keine Passwörter, Token oder Zugangsdaten; Server und Anmeldung werden neu eingerichtet.
