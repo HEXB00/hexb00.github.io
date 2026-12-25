@@ -13,6 +13,24 @@ HEXBOO ships **no channels, films, subscriptions or credentials.**
 
 **Deutsch:** HEXBOO ist ein selbst gehosteter Medienserver für Debian mit Webplayer, Admin Center und App für Android TV / Fire TV – für **eigene oder autorisierte** Quellen. Es werden keine Inhalte, Abonnements oder Zugangsdaten mitgeliefert. Dokumentation auf Deutsch: siehe [Dokumentation](https://hexb00.github.io/#docs) bzw. das Komplettpaket. Öffentliche Vorabversion; die Lizenz ist noch nicht entschieden.
 
+## HEXBOO Standalone — independent Android player
+
+**1.0.0-alpha5** · Android 7.0+ · Android TV / Fire TV / smartphone / tablet. No HEXBOO Server required. Can be installed alongside TV Next.
+
+- Live TV, films, series, XMLTV EPG, local source management for authorised sources.
+- M3U/M3U8, TXT, JSON, Xtream and supported portal sources.
+- 16 app and 16 player layouts, Layout Studio, remote and touch navigation, favourites, resume and encrypted backups.
+
+**Deutsch:** Eigenständiger Player im HEXBOO VOID Design. Quellen direkt in der App einrichten; kein Server nötig. Alpha-Vorschau, im Emulator geprüft; Tests dieser Version auf realer TV-Hardware stehen aus.
+
+| Download | File |
+|---|---|
+| [Standalone alpha5 APK](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/HEXBOO-Standalone-1.0.0-alpha5.apk) | Signed APK |
+| [Documentation](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/HEXBOO-Standalone-1.0.0-alpha5-Dokumentation.zip) | Manual, compatibility, changelog, licence notices and SBOM |
+| [SHA-256 checksums](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/SHA256SUMS-Standalone-alpha5.txt) | APK and documentation |
+
+[Standalone release notes](https://github.com/HEXB00/hexb00.github.io/releases/tag/standalone-v1.0.0-alpha5) · [Official HEXBOO download portal](https://hexb00.github.io/#downloads)
+
 ## Preview 2 — what's new
 
 - Fix permanent live-TV freeze when a source ends the live stream (app and webplayer); bounded reconnect and explicit failure reason.
@@ -52,7 +70,7 @@ Then open `https://SERVER:8443/setup`, paste the setup code, create the administ
 
 [Official download portal / Offizielle Downloads](https://hexb00.github.io/#downloads) · [GitHub Releases](https://github.com/HEXB00/hexb00.github.io/releases)
 
-Current preview: `v5.0.0-preview.2`. The website uses the current release assets when available and retains direct Pages downloads as fallback. GitHub counts release asset downloads, not unique users.
+Current preview: `v5.0.0-preview.2`. The server downloads below are independent of the Standalone pre-release. GitHub counts release asset downloads, not unique users.
 
 | File | Purpose |
 |---|---|
