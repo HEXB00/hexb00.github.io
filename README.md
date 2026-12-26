@@ -15,21 +15,23 @@ HEXBOO ships **no channels, films, subscriptions or credentials.**
 
 ## HEXBOO Standalone — independent Android player
 
-**1.0.0-alpha5** · Android 7.0+ · Android TV / Fire TV / smartphone / tablet. No HEXBOO Server required. Can be installed alongside TV Next.
+**1.0.0-alpha6** · Android 7.0+ · Android TV / Fire TV / smartphone / tablet. No HEXBOO Server required. Can be installed alongside TV Next.
 
 - Live TV, films, series, XMLTV EPG, local source management for authorised sources.
 - M3U/M3U8, TXT, JSON, Xtream and supported portal sources.
 - 16 app and 16 player layouts, Layout Studio, remote and touch navigation, favourites, resume and encrypted backups.
 
-**Deutsch:** Eigenständiger Player im HEXBOO VOID Design. Quellen direkt in der App einrichten; kein Server nötig. Alpha-Vorschau, im Emulator geprüft; Tests dieser Version auf realer TV-Hardware stehen aus.
+**Alpha6:** Improved series import, earlier EPG loading, additional touch controls and the HEXBOO logo. Use **Vollbild** (full-screen preview) at the top of settings to see layout changes in real time. After updating, select **Jetzt aktualisieren** (refresh now) to reload series and EPG.
+
+**Deutsch:** Serienimport und EPG verbessert, zusätzliche Touch-Steuerung und HEXBOO-Logo. Über **Vollbild** oben in den Einstellungen lassen sich Darstellungsänderungen direkt ansehen. Eigenständiger Player im HEXBOO VOID Design. Quellen direkt in der App einrichten; kein Server nötig. Alpha-Vorschau, im Emulator geprüft; Tests dieser Version auf realer TV-Hardware stehen aus.
 
 | Download | File |
 |---|---|
-| [Standalone alpha5 APK](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/HEXBOO-Standalone-1.0.0-alpha5.apk) | Signed APK |
-| [Documentation](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/HEXBOO-Standalone-1.0.0-alpha5-Dokumentation.zip) | Manual, compatibility, changelog, licence notices and SBOM |
-| [SHA-256 checksums](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha5/SHA256SUMS-Standalone-alpha5.txt) | APK and documentation |
+| [Standalone alpha6 APK](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha6/HEXBOO-Standalone-1.0.0-alpha6.apk) | Signed APK |
+| [Documentation](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha6/HEXBOO-Standalone-1.0.0-alpha6-Dokumentation.zip) | Manual, compatibility, changelog, licence notices and SBOM |
+| [SHA-256 checksums](https://github.com/HEXB00/hexb00.github.io/releases/download/standalone-v1.0.0-alpha6/SHA256SUMS-Standalone-alpha6.txt) | APK and documentation |
 
-[Standalone release notes](https://github.com/HEXB00/hexb00.github.io/releases/tag/standalone-v1.0.0-alpha5) · [Official HEXBOO download portal](https://hexb00.github.io/#downloads)
+[Standalone release notes](https://github.com/HEXB00/hexb00.github.io/releases/tag/standalone-v1.0.0-alpha6) · [Official HEXBOO download portal](https://hexb00.github.io/#downloads)
 
 ## Preview 2 — what's new
 
